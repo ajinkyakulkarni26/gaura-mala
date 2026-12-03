@@ -32,7 +32,7 @@ jobs:
           retry-on-snapshot-warnings-timeout: 600
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           languages: java-kotlin
           build-mode: manual
@@ -115,7 +115,7 @@ jobs:
           python3 scripts/check_release_aab.py app/build/outputs/bundle/release/app-release.aab
 
       - name: Analyze with CodeQL
-        uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           category: '/language:java-kotlin'
 
