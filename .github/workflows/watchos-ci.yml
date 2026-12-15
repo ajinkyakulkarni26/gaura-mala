@@ -30,7 +30,7 @@ jobs:
         run: swift test --package-path watchos/GauraMalaCore
 
       - name: Initialize CodeQL for Swift
-        uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+        uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4
         with:
           languages: swift
           build-mode: manual
@@ -70,6 +70,6 @@ jobs:
           echo "Validated watch-only container, watch app, and widget extension in archive."
 
       - name: Analyze Swift with CodeQL
-        uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4
         with:
           category: '/language:swift'
